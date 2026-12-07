@@ -99,9 +99,6 @@ Testing is performed to ensure:
 ```text
 simple-calculator/
 │
-├── .github/
-│   └── ISSUE_TEMPLATE/
-│
 ├── calculator.py
 ├── tests.py
 ├── README.md
