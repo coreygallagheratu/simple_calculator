@@ -99,10 +99,16 @@ Testing is performed to ensure:
 ```text
 simple-calculator/
 │
-├── calculator.py
-├── tests.py
+├── src/
+│   ├── calculator.py
+│   └── operations.py
+│
+├── tests/
+│   └── test_operations.py
+│
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
 ```
 
 ---
