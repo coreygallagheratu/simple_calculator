@@ -276,12 +276,51 @@ simple-calculator/
 
 ---
 
+## Security Measures
 
-## Author
+Several security controls have been implemented within the repository to protect the source code.
 
-Developed as part of a Continuous Assessment project.
+### Branch Protection
 
----
+The `main` branch is protected using GitHub Branch Protection Rules.
+
+The following protections are enabled:
+
+- Pull Requests are required before changes can be merged.
+- Status checks must pass before merging.
+- Force pushes are blocked.
+- Branch deletions are restricted.
+
+These controls help ensure that all changes are reviewed and properly validated before being merged into the main branch.
+
+### Secret Protection
+
+Sensitive files and secrets are excluded from version control through the `.gitignore` file.
+
+Examples include:
+
+```text
+.env
+.env.local
+secrets.json
+*.pem
+*.key
+*venv/
+venv/
+```
+
+This helps prevent API keys, credentials, and other sensitive information from being committed to the repository.
+
+### GitHub Security Features
+
+The repository makes use of several GitHub security features:
+
+- Security Policy
+- Private Vulnerability Reporting
+- Dependabot Alerts
+- Secret Scanning Alerts
+
+These features help identify security issues and allow vulnerabilities to be reported privately.
 
 ## Licence
 
