@@ -140,6 +140,39 @@ Each feature branch is merged into `main` using a Pull Request. Pull Requests in
 
 This approach ensures code changes are tracked, reviewed, and linked to project requirements throughout development.
 
+## Commit Message Strategy
+
+This project follows a structured commit message convention to ensure that changes are easy to understand and trace back to GitHub issues.
+
+### Commit Format
+
+```text
+type: short description (#issue-number)
+```
+
+### Commit Types
+
+| Type | Purpose |
+|--------|---------|
+| feat | New feature implementation |
+| fix | Bug fix |
+| test | Unit or functional testing |
+| docs | Documentation updates |
+| chore | General maintenance and project setup |
+| refactor | Code improvements without changing functionality |
+
+### Examples
+
+```text
+feat: implement addition function (#2)
+
+test: add and refine addition unit tests (#9)
+
+docs: complete README documentation (#10)
+
+chore: create project structure (#1)
+```
+
 ## Testing
 
 Testing is performed to ensure:
