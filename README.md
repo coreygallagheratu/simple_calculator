@@ -83,6 +83,62 @@ Backlog → Ready → In Progress → Review → Testing → Done
 - Documentation
 
 ---
+## Branching Strategy
+
+This project follows a feature branching strategy.
+
+### Main Branch
+
+The `main` branch contains working and tested code that is ready for release.
+
+### Feature Branches
+
+New features are developed in separate branches before being merged into `main` through a Pull Request.
+
+The following naming convention is used:
+
+```text
+feature/issue-number-description
+```
+
+Examples:
+
+```text
+feature/2-addition-function
+feature/3-subtraction-function
+```
+
+### Development Workflow
+
+1. Create a new feature branch from `main`.
+2. Implement the feature.
+3. Commit changes using commit messages.
+4. Push the branch to GitHub.
+5. Create a Pull Request.
+6. Review and merge the Pull Request into `main`.
+7. Update the associated GitHub issue and project board.
+
+### Example
+
+```text
+main
+│
+├── feature/2-addition-function
+│        └── Merged
+│
+├── feature/3-subtraction-function
+│        └── Merged
+```
+
+### Pull Request Process
+
+Each feature branch is merged into `main` using a Pull Request. Pull Requests include:
+
+- A summary of the implemented feature.
+- A reference to the related GitHub issue.
+- Testing information where applicable.
+
+This approach ensures code changes are tracked, reviewed, and linked to project requirements throughout development.
 
 ## Testing
 
