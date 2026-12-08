@@ -173,15 +173,88 @@ docs: complete README documentation (#10)
 chore: create project structure (#1)
 ```
 
-## Testing
+## Unit Testing and Traceability
 
-Testing is performed to ensure:
+The project uses unit testing to verify that calculator operations function correctly. Testing was implemented using the `pytest` framework.
 
-- Operations return correct results.
-- Invalid inputs are handled appropriately.
-- User interface components function correctly.
+### Sprint
 
----
+Testing was completed during:
+
+```text
+Sprint 2 - Unit Testing and Validation
+```
+
+Sprint Goal:
+
+> Generate and execute unit tests for calculator functionality.
+
+### Issue, Code and Test 
+
+| GitHub Issue | Source Code | Test File |
+|-------------|-------------|-----------|
+| #2 Addition Function | `src/operations.py` | `tests/test_operations.py` |
+
+### Unit Test Coverage
+
+The `add()` function was tested using multiple scenarios:
+
+- Positive numbers
+- Negative numbers
+- Zero values
+- Mixed positive and negative numbers
+- Floating-point values
+
+Example test:
+
+```python
+def test_add_positive_numbers():
+    assert add(1, 2) == 3
+```
+
+### Test Execution
+
+Tests were executed using:
+
+```bash
+pytest
+```
+
+Successful execution produced:
+
+```text
+===== 5 passed =====
+```
+<img width="3012" height="290" alt="unit_test" src="https://github.com/user-attachments/assets/514eb1a2-fe4f-4871-979b-828b797d8d60" />
+
+### Test Refinement
+
+The test suite was refined from an initial basic test structure to include multiple test cases covering different inputs.
+
+### Version Control Integration
+
+The testing process was managed using:
+
+- GitHub Issues
+- Feature Branches
+- Commits
+- Pull Requests
+
+Example workflow:
+
+```text
+Issue #9
+    ↓
+feature/9-unit-tests
+    ↓
+test: add and refine addition unit tests (#9)
+    ↓
+Pull Request
+    ↓
+Merge to main
+```
+
+This workflow ensures all testing activities are traceable, documented, and linked directly to project requirements.
 
 ## Repository Structure
 
