@@ -1,6 +1,22 @@
+# Python cache files
 __pycache__/
 *.pyc
-.idea/
+
+# Virtual environments
 venv/
 .venv/
+
+# IDE files
 .idea/
+
+# Environment variables and secrets
+.env
+.env.local
+secrets.json
+config/secrets.json
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
