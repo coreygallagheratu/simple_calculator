@@ -21,6 +21,31 @@ The application provides a clear and user-friendly interface allowing users to p
 
 ---
 
+## Technologies Used
+
+- Python
+- Pytest
+- Flake8
+- Git
+- GitHub
+- GitHub Actions
+- GitHub Projects
+
+---
+
+## Continuous Integration
+
+This project uses GitHub Actions to automatically validate changes whenever code is pushed or submitted through a pull request.
+
+The workflow performs the following checks:
+
+- Installs project dependencies
+- Runs Flake8 code quality checks
+- Executes Pytest unit tests
+- Validates code before merging into the main branch
+
+This helps ensure code quality, reliability, and consistency throughout development.
+
 ## Project Objectives
 
 The objectives of this project are to:
@@ -35,16 +60,6 @@ The objectives of this project are to:
   - Milestones
   - Definitions of Ready (DoR)
   - Definitions of Done (DoD)
-
----
-
-## Technologies Used
-
-- Python
-- Tkinter (GUI)
-- Git
-- GitHub
-- GitHub Projects
 
 ---
 
@@ -227,10 +242,6 @@ Successful execution produced:
 ```
 <img width="3012" height="290" alt="unit_test" src="https://github.com/user-attachments/assets/514eb1a2-fe4f-4871-979b-828b797d8d60" />
 
-### Test Refinement
-
-The test suite was refined from an initial basic test structure to include multiple test cases covering different inputs.
-
 ### Version Control Integration
 
 The testing process was managed using:
@@ -261,17 +272,21 @@ This workflow ensures all testing activities are traceable, documented, and link
 ```text
 simple-calculator/
 │
+├── .github/
+│   └── workflows/
+│      └── python-ci.yml
+│ 
 ├── src/
 │   ├── calculator.py
 │   └── operations.py
 │
 ├── tests/
 │   └── test_operations.py
-│
-├── README.md
-├── requirements.txt
+│.gitignore
+├── .gitignore
+├──  README.md
 ├── security.md
-└── .gitignore
+└── requirements.txt
 ```
 
 ---
