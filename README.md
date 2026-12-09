@@ -237,9 +237,6 @@ pytest
 
 Successful execution produced:
 
-```text
-===== 5 passed =====
-```
 <img width="3012" height="290" alt="unit_test" src="https://github.com/user-attachments/assets/514eb1a2-fe4f-4871-979b-828b797d8d60" />
 
 ### Version Control Integration
@@ -282,9 +279,9 @@ simple-calculator/
 │
 ├── tests/
 │   └── test_operations.py
-│.gitignore
+│
 ├── .gitignore
-├──  README.md
+├── README.md
 ├── security.md
 └── requirements.txt
 ```
@@ -324,7 +321,7 @@ secrets.json
 venv/
 ```
 
-This helps prevent API keys, credentials, and other sensitive information from being committed to the repository.
+This helps prevent API keys and sensitive information from being committed to the repository.
 
 ### GitHub Security Features
 
