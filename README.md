@@ -335,5 +335,4 @@ The repository makes use of several GitHub security features:
 These features help identify security issues and allow vulnerabilities to be reported privately.
 
 ## Licence
-
 This project is intended for educational purposes.
